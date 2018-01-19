@@ -6,7 +6,7 @@
 1. [Automatic tag](#Automatic-tag)
 1. [Manual tag](#Manual-tag)
 1. [Rename file](#Rename-file)
-1. [Batch helper](#Batch-helper)
+1. [Batch helper](#Batchhelper)
 
 ### Database search
 
@@ -53,7 +53,7 @@ Rename all selected files or the working folder using a specific pattern.
 There is also a list of all available patterns.
 For example, pattern "_%p - %t_" will rename the file with _"position - title"__.mp3_
 
-### Batch helper
+### Batchhelper
 
 ![Batch helper](https://github.com/fstarred/modernaudiotagger/blob/master/docs/assets/batch_s.jpg?raw=true)
 
