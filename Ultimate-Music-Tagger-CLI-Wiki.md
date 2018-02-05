@@ -16,7 +16,7 @@ Ultimate Music Tagger Shell is a powerful command line music tagger.
    - [rename file](#rename-single-file)
    - [rename multiple files](#rename-multiple-files)
    - [rename directory](#rename-directory)
-
+- [Linux / OS X](#linux-and-os-x)
 
 
 ## tag
@@ -55,3 +55,13 @@ Ultimate Music Tagger Shell is a powerful command line music tagger.
 
 ### rename directory
 `umtagger.exe rename "Slipknot Album" -ref=".\Slipknot\Spit it out.mp3" -pattern="%aa %ta %r %d"`
+
+## Linux and OS X
+
+Ultimate Music Tagger run under Linux or OsX with [mono](http://www.mono-project.com/download/)
+
+To install mono and run UMT follow these simple steps:
+
+1. Download and install mono runtime for your running OS [from this page](http://www.mono-project.com/download/)
+1. Download latest Xrns2XMod release for your running OS [from this page](https://github.com/fstarred/modernaudiotagger/releases)
+1. Run `mono umtagger.exe [args]`
