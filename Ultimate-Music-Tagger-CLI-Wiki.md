@@ -1,6 +1,6 @@
 Ultimate Music Tagger Shell is a powerful command line music tagger.
 
-# Ultimate Music Tagger table of contents:
+# Ultimate Music Tagger table of contents
 
 - [tag](#tag)
    - [single file](#tag-single-file)
