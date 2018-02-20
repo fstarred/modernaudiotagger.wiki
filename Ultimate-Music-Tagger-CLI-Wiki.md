@@ -5,9 +5,11 @@ Ultimate Music Tagger Shell is a powerful command line music tagger.
 - [tag](#tag)
    - [single file](#tag-single-file)
      - [lastfm mode](#tag-single-file---lastfm-mode)
+     - [music brainz mode](#tag-single-file---music-brainz-mode)
      - [manual mode](#tag-single-file---manual-mode)
    - [multiple files](#tag-multiple-files)
      - [lastfm mode](#tag-multiple-files---lastfm-mode)
+     - [music brainz mode](#tag-multiple-files---music-brainz-mode)
      - [manual mode](#tag-multiple-files---manual-mode)
 - [read](#read)
    - [read file](#read-single-file)
@@ -26,13 +28,19 @@ Ultimate Music Tagger Shell is a powerful command line music tagger.
 #### tag single file - lastfm mode
 `umtagger.exe tag "The Beatles - Helter Skelter.mp3" -mode lastfm -title="Helter Skelter" -artist="The Beatles" -fields=ALL`
 
+#### tag single file - music brainz mode
+`umtagger.exe tag "The Beatles - Helter Skelter.mp3" -mode mbrainz -title="Helter Skelter" -artist="The Beatles" -fields=ALL -mbrainzmode=title`
+
 #### tag single file - manual mode
 `umtagger.exe tag "The Beatles - Helter Skelter.mp3" -mode manual -rartist="Release Artist" -tartist="Track Artist" -album="My Album" -year=1968 -image="The Beatles logo.png" -genres="rock, hard rock" -title="Helter Skelter" -position=1 -fields=ALL `
 
 ### tag multiple files
 
 #### tag multiple files - lastfm mode
-`umtagger.exe tag "Slipknot\*.mp3" -mode lastfm -album Slipknot -artist="Slipknot" -match=n -fields=ALL`
+`umtagger.exe tag "Slipknot\*.mp3" -mode lastfm -album Slipknot -artist="Slipknot" -match=t -fields=ALL`
+
+#### tag multiple files - music brainz mode
+`umtagger.exe tag "Slipknot\*.mp3" -mode mbrainz -album Slipknot -artist="Slipknot" -match=t -fields=ALL -mbrainzmode=title` 
 
 #### tag multiple files - manual mode
 `umtagger.exe tag "Slipknot\*.mp3" -mode manual -rartist="A Artist" -tartist="Slipknot T" -album="Slipknot album"  -year=2001 -genres="metal, heavy metal" -image="D:\Images\Logo_slipknot.png" -fields=ALL`
